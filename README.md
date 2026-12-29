@@ -6,8 +6,6 @@ A console-based memory matching card game written in C++. Supports saving/loadin
 
 The game is a single source file, `memory_game/main.cpp`. It runs on Windows.
 
-### Command line (no Visual Studio needed)
-
 With a MinGW-w64 `g++` on your PATH, run this in the repository root:
 
 ```
@@ -15,10 +13,6 @@ g++ -std=c++17 -O2 -static memory_game/main.cpp -o memory_game.exe
 ```
 
 `-static` puts the C++ runtime inside the exe, so `memory_game.exe` runs on other Windows PCs without extra DLLs.
-
-### Visual Studio
-
-Open `memory_game.sln` in Visual Studio 2022 (with the "Desktop development with C++" workload), select `Release` and `x64`, then choose Build > Build Solution. The exe is written to `x64/Release/memory_game.exe`.
 
 ## Run
 
